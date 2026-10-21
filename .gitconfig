@@ -69,6 +69,7 @@
 [sendemail]
 	suppresscc = self
 	bcc = Tobias Klauser <tklauser@distanz.ch>
+	envelopeSender = auto
 [stash]
 	showPatch = true
 [tag]

@@ -40,6 +40,7 @@
 	pending = codereview pending
 	submit = codereview submit
 	sync = codereview sync
+	show-commit = show --pretty=format:'%H %s' --no-patch
 [pretty]
 	fixes = Fixes: %h (\"%s\")
 	commit = %h (\"%s\")

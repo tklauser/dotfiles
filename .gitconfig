@@ -114,8 +114,6 @@
 	path = ~/.config/git/with-signoff-hook
 [safe]
 	directory = /home/tklauser/go/src/github.com/cilium/cilium
-[url "ssh://git@github.com/"]
-	insteadOf = https://github.com/
 [credential "https://github.com"]
 	helper = 
 	helper = !/usr/bin/gh auth git-credential
